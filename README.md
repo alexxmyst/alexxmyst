@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi there! 👋 I'm Aleksandra
 
-<!--
-**alexxmyst/alexxmyst** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student working toward becoming a **Data Engineer** with a strong focus on **Bioinformatics and Computational Biology**. 
 
-Here are some ideas to get you started:
+My goal is to design scalable, high-performance data pipelines to process and analyze complex biological and genomic datasets.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🔭 What I'm currently working on:
+- Strengthening core Data Engineering skills: Python pipelines, advanced SQL, and data modeling.
+- Exploring bioinformatics workflows, sequence processing, and biological file formats.
+- Getting hands-on with containerization and cloud data tools.
+
+### 🛠️ Tech Stack & Tools:
+- **Languages:** Python, SQL, Bash
+- **Data & BI:** Power BI, Microsoft Fabric, Pandas, Polars
+- **Tools & Systems:** Git, Linux, Docker (in progress)
